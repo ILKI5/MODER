@@ -1,7 +1,7 @@
 from aiogram import Bot, Dispatcher, F
 from aiogram.types import Message
 
-TOKEN = "9259465516:AAEPwvVeamJ06wcpUQBHYtqdCe8hTO7Y_ec"
+TOKEN = "9259465516:AAHMjaUTmADQxK74_zP4aLU8BLv7wUiQDqE"
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
